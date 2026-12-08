@@ -1,0 +1,13 @@
+.subckt LM6181 1 2 3 4 5
+Rinp 1 0 10Meg
+Ebuf 6 0 1 0 1
+Rinv 6 2 50
+G1 0 7 6 2 0.02
+Rt 7 0 2.37Meg
+Ct 7 0 4.8p
+Ep2 8 0 7 0 1
+Rp2 8 9 100
+Cp2 9 0 19.34p
+Bclamp 10 0 V=13.5*tanh(V(9)/13.5)
+Rout 10 5 12
+.ends LM6181
